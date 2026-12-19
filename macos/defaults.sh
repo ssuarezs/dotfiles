@@ -11,8 +11,15 @@ readonly SPOTLIGHT_FINDER_SEARCH_HOTKEY_ID=65
 
 configure_dock() {
   defaults write com.apple.dock autohide -bool true
+  defaults write com.apple.dock autohide-delay -float 0.1
+  defaults write com.apple.dock autohide-time-modifier -float 0.5
+  defaults write com.apple.dock mineffect -string scale
+  defaults write com.apple.dock tilesize -int 70
+  defaults write com.apple.dock magnification -bool true
+  defaults write com.apple.dock largesize -int 78
+  defaults write com.apple.dock launchanim -bool true
   defaults write com.apple.dock show-recents -bool false
-  defaults write com.apple.dock orientation -string left
+  defaults write com.apple.dock orientation -string bottom
 }
 
 disable_spotlight_hotkey() {
