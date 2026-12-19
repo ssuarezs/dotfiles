@@ -12,7 +12,8 @@ for brew_bin in $brew_candidates; do
 done
 unset brew_candidates brew_bin
 
-export PATH="$HOME/.local/bin:$HOME/bin:$PATH"
+export DOTNET_ROOT="$HOME/.dotnet"
+export PATH="$HOME/.local/bin:$HOME/bin:$DOTNET_ROOT:$DOTNET_ROOT/tools:$PATH"
 
 export EDITOR="nvim"
 export VISUAL="nvim"

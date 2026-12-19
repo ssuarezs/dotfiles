@@ -4,6 +4,12 @@ set -euo pipefail
 DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 OS="$(uname -s)"
 
+trusted_taps=(
+  jandedobbeleer/oh-my-posh
+  oven-sh/bun
+  microsoft/aspire
+)
+
 cli_tools=(
   git
   gh
@@ -25,6 +31,24 @@ terminal_tools=(
   zsh-completions
   zsh-autosuggestions
   zsh-syntax-highlighting
+)
+
+language_runtimes=(
+  node
+  oven-sh/bun/bun
+)
+
+# Side-by-side SDKs under ~/.dotnet. LTS and STS always resolve to the newest
+# release of each track, so future versions (12, 13, ...) are picked up on rerun.
+dotnet_sdk_channels=(
+  10.0
+  11.0
+  LTS
+  STS
+)
+
+dotnet_tools=(
+  microsoft/aspire/aspire
 )
 
 linux_only_tools=(
@@ -59,6 +83,14 @@ load_brew() {
   exit 1
 }
 
+trust_taps() {
+  local tap
+  for tap in "$@"; do
+    brew tap "$tap"
+    brew trust --tap "$tap"
+  done
+}
+
 install_formulae() {
   local formula
   for formula in "$@"; do
@@ -79,6 +111,16 @@ install_casks() {
       brew install --cask "$cask"
     fi
   done
+}
+
+install_dotnet_sdks() {
+  local install_script channel
+  install_script="$(mktemp)"
+  curl -fsSL https://dot.net/v1/dotnet-install.sh -o "$install_script"
+  for channel in "$@"; do
+    bash "$install_script" --channel "$channel" --install-dir "$HOME/.dotnet"
+  done
+  rm -f "$install_script"
 }
 
 install_oh_my_zsh() {
@@ -142,6 +184,9 @@ fix_insecure_completion_dirs() {
 load_brew
 brew update
 
+echo "==> Trusted taps"
+trust_taps "${trusted_taps[@]}"
+
 echo "==> CLI tools"
 install_formulae "${cli_tools[@]}"
 
@@ -149,6 +194,15 @@ echo "==> Terminal tools"
 install_formulae "${terminal_tools[@]}"
 if is_linux; then
   install_formulae "${linux_only_tools[@]}"
+fi
+
+echo "==> Language runtimes"
+install_formulae "${language_runtimes[@]}"
+
+echo "==> .NET SDKs"
+install_dotnet_sdks "${dotnet_sdk_channels[@]}"
+if is_macos; then
+  install_casks "${dotnet_tools[@]}"
 fi
 
 if is_macos; then
