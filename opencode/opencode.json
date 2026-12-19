@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": ["~/.claude/rules/*.md"],
+  "mcp": {
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp/oauth",
+      "enabled": true
+    },
+    "servers": {
+      "datagrip": {
+        "type": "remote",
+        "url": "http://127.0.0.1:64402/stream"
+      }
+    }
+  }
+}

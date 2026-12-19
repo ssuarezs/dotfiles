@@ -226,6 +226,7 @@ link_with_backup "$DOTFILES_DIR/lazygit" "$HOME/.config/lazygit"
 link_with_backup "$DOTFILES_DIR/agents/AGENTS.md" "$HOME/.claude/CLAUDE.md"
 link_with_backup "$DOTFILES_DIR/agents/claude-rules" "$HOME/.claude/rules"
 link_with_backup "$DOTFILES_DIR/agents/AGENTS.md" "$HOME/.config/opencode/AGENTS.md"
+link_with_backup "$DOTFILES_DIR/opencode/opencode.json" "$HOME/.config/opencode/opencode.json"
 if is_macos; then
   link_with_backup "$DOTFILES_DIR/karabiner" "$HOME/.config/karabiner"
 fi
