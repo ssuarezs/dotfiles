@@ -6,8 +6,18 @@ if [[ "$(uname -s)" != "Darwin" ]]; then
   exit 0
 fi
 
-readonly SPOTLIGHT_SEARCH_HOTKEY_ID=64
-readonly SPOTLIGHT_FINDER_SEARCH_HOTKEY_ID=65
+# Cmd+Tab (Dock) and Cmd+Q (app menu) are not symbolic hotkeys, so they keep working.
+readonly SYSTEM_HOTKEY_IDS=(
+  7 8 9 10 11 12 13
+  15 16 17 18 19 20 21 22 23 24 25 26 27
+  28 29 30 31 32 33 34 35 36 37
+  52 53 54 57 59 60 61 64 65
+  79 80 81 82 98
+  118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133
+  159 160 162 163 164 175 179 184 190 222
+  233 235 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251
+  256 257 258 260
+)
 
 configure_dock() {
   defaults write com.apple.dock autohide -bool true
@@ -22,27 +32,11 @@ configure_dock() {
   defaults write com.apple.dock orientation -string bottom
 }
 
-disable_spotlight_hotkey() {
-  local hotkey_id="$1" char_code="$2" key_code="$3" modifiers="$4"
-  defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add "$hotkey_id" "
-    <dict>
-      <key>enabled</key><false/>
-      <key>value</key>
-      <dict>
-        <key>parameters</key>
-        <array>
-          <integer>$char_code</integer>
-          <integer>$key_code</integer>
-          <integer>$modifiers</integer>
-        </array>
-        <key>type</key><string>standard</string>
-      </dict>
-    </dict>"
-}
-
-disable_spotlight() {
-  disable_spotlight_hotkey "$SPOTLIGHT_SEARCH_HOTKEY_ID" 32 49 1048576
-  disable_spotlight_hotkey "$SPOTLIGHT_FINDER_SEARCH_HOTKEY_ID" 32 49 1572864
+disable_system_hotkeys() {
+  local hotkey_id
+  for hotkey_id in "${SYSTEM_HOTKEY_IDS[@]}"; do
+    defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add "$hotkey_id" '<dict><key>enabled</key><false/></dict>'
+  done
   /System/Library/PrivateFrameworks/SystemAdministration.framework/Resources/activateSettings -u || true
 }
 
@@ -75,7 +69,7 @@ restart_affected_apps() {
 }
 
 configure_dock
-disable_spotlight
+disable_system_hotkeys
 configure_keyboard
 configure_finder
 restart_affected_apps
