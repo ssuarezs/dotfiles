@@ -7,7 +7,7 @@ return {
                 transparentBackground = false,
                 solidBlackBackground = false,
                 showAccentHighlights = false,
-                hideEmptyWorkspaces = true,
+                hideEmptyWorkspaces = false,
                 reserveLayoutSpace = true,
             },
             center = {},

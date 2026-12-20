@@ -79,6 +79,11 @@ local settings: OmniWMSettings = {
             minHeight = 320,
             minWidth = 660,
         },
+        {
+            assignToWorkspace = "3",
+            bundleId = "com.jetbrains.datagrip",
+            id = "40F0CD99-EB4B-4066-BAB4-A1BD591B2234",
+        },
     },
     appTheming = {
         custom = {},
@@ -1394,7 +1399,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "1",
-            displayName = "Web",
+            displayName = "DEV",
         },
         {
             id = "454CECD4-5E9D-4ED1-95D7-979D48817F5F",
@@ -1403,7 +1408,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "2",
-            displayName = "Terminal",
+            displayName = "WEB",
         },
         {
             id = "BEB842B5-E894-4791-9FD1-397C3CDD3538",
@@ -1412,7 +1417,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "3",
-            displayName = "Notes",
+            displayName = "DB",
         },
         {
             id = "248AA883-2261-4D45-943C-79C0E46A232B",
@@ -1421,7 +1426,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "4",
-            displayName = "Comms",
+            displayName = "COMMS",
         },
         {
             id = "8B8C45D6-CE9E-41D9-BD50-BE4989D5E3DE",
@@ -1430,7 +1435,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "5",
-            displayName = "Misc",
+            displayName = "ME",
         },
     },
 }
