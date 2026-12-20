@@ -231,6 +231,7 @@ link_with_backup "$DOTFILES_DIR/opencode/opencode.json" "$HOME/.config/opencode/
 if is_macos; then
   link_with_backup "$DOTFILES_DIR/karabiner" "$HOME/.config/karabiner"
   link_with_backup "$DOTFILES_DIR/omniwm/settings.luau" "$HOME/.config/omniwm/settings.luau"
+  link_with_backup "$DOTFILES_DIR/omniwm/shell/shell.luau" "$HOME/.config/omniwm/shell/shell.luau"
 fi
 
 echo "==> tmux plugins"
