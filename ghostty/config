@@ -20,7 +20,7 @@ window-step-resize = false
 window-padding-balance = true
 macos-titlebar-style = transparent
 macos-titlebar-proxy-icon = hidden
-title = "Citadel"
+title = " "
 
 gtk-tabs-location = hidden
 

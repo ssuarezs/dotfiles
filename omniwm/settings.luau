@@ -94,7 +94,7 @@ local settings: OmniWMSettings = {
             enabled = false,
             strength = 0.05,
         },
-        width = 3.5,
+        width = 2.5,
     },
     clipboard = {
         historyEnabled = false,
@@ -139,10 +139,10 @@ local settings: OmniWMSettings = {
     gaps = {
         fullscreenUsesOuterGaps = false,
         outer = {
-            bottom = 0,
-            left = 0,
-            right = 0,
-            top = 0,
+            bottom = 8,
+            left = 8,
+            right = 8,
+            top = 8,
         },
         size = 16,
     },
