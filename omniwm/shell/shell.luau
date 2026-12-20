@@ -4,22 +4,36 @@ return {
             workspaceBar = {
                 position = "overlappingMenuBar",
                 windowLevel = "popup",
-                transparentBackground = false,
+                transparentBackground = true,
                 solidBlackBackground = false,
                 showAccentHighlights = false,
                 hideEmptyWorkspaces = false,
                 reserveLayoutSpace = true,
+                height = 32,
             },
-            center = {},
+            center = {
+                "media",
+            },
             leading = {
-                "app-menu",
+                "omniwm",
                 "workspaces",
             },
             trailing = {
-                "omniwm",
-                "battery-details",
+                "bluetooth",
                 "wifi",
+                "battery-details",
                 "clock",
+            },
+            widgets = {
+                workspaces = {
+                    indicator = "underline",
+                    compact = true,
+                    occupiedBackground = false,
+                    showColumnGroups = false,
+                },
+                omniwm = {
+                    iconColor = "#efffecff",
+                },
             },
         },
     },

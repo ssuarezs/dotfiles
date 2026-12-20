@@ -2,87 +2,65 @@
 local settings: OmniWMSettings = {
     appRules = {
         {
-            bundleId = "com.openai.codex",
-            id = "6A31F08A-4051-4354-B439-42F4C71894A3",
-            minHeight = 600,
-            minWidth = 800,
-        },
-        {
-            bundleId = "com.eltima.cmd1.pro.mas",
-            id = "4BA546DA-2875-4BEF-B13F-1539E833B1A0",
-            minHeight = 550,
-            minWidth = 950,
-        },
-        {
             bundleId = "com.google.Chrome",
             id = "486CEFA6-69AA-4A3C-AF27-BCD38F4F138B",
             minHeight = 375,
             minWidth = 500,
-        },
-        {
-            bundleId = "dev.zed.Zed",
-            id = "979F05F4-FFA2-4EDD-B23F-08A9944C759F",
-            minHeight = 240,
-            minWidth = 360,
-        },
-        {
-            bundleId = "com.apple.Safari",
-            id = "81426D13-C1A5-475E-AFBC-00BBA05042D0",
-            minHeight = 220,
-            minWidth = 574,
-        },
-        {
-            bundleId = "app.zen-browser.zen",
-            id = "1CF39647-F30D-4E76-9686-79B551F1B094",
-            minHeight = 495,
-            minWidth = 500,
+            assignToWorkspace = "4",
         },
         {
             bundleId = "org.mozilla.firefox",
             id = "005C00D3-F665-47F8-BDAE-D80790E9E46B",
             minHeight = 120,
             minWidth = 500,
-        },
-        {
-            bundleId = "company.thebrowser.dia",
-            id = "C21156B1-0224-4998-97E3-8F4FA65B9F3B",
-            minHeight = 420,
-            minWidth = 500,
+            assignToWorkspace = "2",
         },
         {
             bundleId = "com.spotify.client",
             id = "2DE9390B-0DB4-4D0C-9ABA-06F76F1D4EA9",
             minHeight = 600,
             minWidth = 800,
+            assignToWorkspace = "5",
         },
         {
             bundleId = "com.hnc.Discord",
             id = "AF752D95-8497-4844-BE20-4C93E73BAEF2",
             minHeight = 500,
             minWidth = 800,
+            assignToWorkspace = "5",
         },
         {
             bundleId = "com.mitchellh.ghostty",
             id = "7876C9EF-437E-4D4F-9C27-B1B02F4AABCE",
             minHeight = 48,
             minWidth = 90,
-        },
-        {
-            bundleId = "com.microsoft.Outlook",
-            id = "8ECAB78B-BCDD-4245-BC25-1609A49B1C86",
-            minHeight = 650,
-            minWidth = 930,
-        },
-        {
-            bundleId = "com.apple.MobileSMS",
-            id = "552FB77D-BF0E-4737-90A6-B5BC6986C579",
-            minHeight = 320,
-            minWidth = 660,
+            assignToWorkspace = "1",
         },
         {
             assignToWorkspace = "3",
             bundleId = "com.jetbrains.datagrip",
             id = "40F0CD99-EB4B-4066-BAB4-A1BD591B2234",
+        },
+        {
+            bundleId = "com.apple.finder",
+            id = "687F1EB5-D9D6-4A03-A10A-FF254F2CB99D",
+            layout = "float",
+            assignToWorkspace = "5",
+        },
+        {
+            assignToWorkspace = "4",
+            bundleId = "com.tinyspeck.slackmacgap",
+            id = "260038F5-5730-4720-8D0F-31F83D7AF08A",
+        },
+        {
+            assignToWorkspace = "3",
+            bundleId = "com.electron.dockerdesktop",
+            id = "0FE76F1F-1299-4601-B2FB-CCD6DAA0CE92",
+        },
+        {
+            assignToWorkspace = "3",
+            bundleId = "com.jetbrains.rider",
+            id = "FE59C130-8F4F-4FC0-8353-AF3FF92416B6",
         },
     },
     appTheming = {
@@ -106,9 +84,9 @@ local settings: OmniWMSettings = {
         aboveWindows = false,
         color = {
             alpha = 1,
-            blue = 1,
-            green = 0.9131749412407882,
-            red = 0.6955523471962721,
+            blue = 0.9271415197984983,
+            green = 1,
+            red = 0.9710028858730957,
         },
         enabled = true,
         inactiveWindowDimming = {
@@ -1399,7 +1377,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "1",
-            displayName = "DEV",
+            displayName = "forge",
         },
         {
             id = "454CECD4-5E9D-4ED1-95D7-979D48817F5F",
@@ -1408,7 +1386,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "2",
-            displayName = "WEB",
+            displayName = "beacon",
         },
         {
             id = "BEB842B5-E894-4791-9FD1-397C3CDD3538",
@@ -1417,7 +1395,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "3",
-            displayName = "DB",
+            displayName = "anvil",
         },
         {
             id = "248AA883-2261-4D45-943C-79C0E46A232B",
@@ -1426,7 +1404,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "4",
-            displayName = "COMMS",
+            displayName = "atrium",
         },
         {
             id = "8B8C45D6-CE9E-41D9-BD50-BE4989D5E3DE",
@@ -1435,7 +1413,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "5",
-            displayName = "ME",
+            displayName = "grove",
         },
     },
 }
