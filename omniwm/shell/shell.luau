@@ -26,7 +26,7 @@ return {
             },
             widgets = {
                 workspaces = {
-                    indicator = "underline",
+                    indicator = "minimal",
                     compact = true,
                     occupiedBackground = false,
                     showColumnGroups = false,
