@@ -101,9 +101,9 @@ local settings: OmniWMSettings = {
         aboveWindows = false,
         color = {
             alpha = 1,
-            blue = 0.979300037944676,
-            green = 1,
-            red = 0.08458520228437894,
+            blue = 1,
+            green = 0.9131749412407882,
+            red = 0.6955523471962721,
         },
         enabled = true,
         inactiveWindowDimming = {
@@ -111,7 +111,7 @@ local settings: OmniWMSettings = {
             enabled = false,
             strength = 0.05,
         },
-        width = 5,
+        width = 3.5,
     },
     clipboard = {
         historyEnabled = false,
@@ -1322,8 +1322,8 @@ local settings: OmniWMSettings = {
         links = {},
         programs = {},
         services = {
-            lyrics = true,
-            weather = true,
+            lyrics = false,
+            weather = false,
         },
         widgets = {},
     },
@@ -1357,7 +1357,7 @@ local settings: OmniWMSettings = {
         backgroundOpacity = 0.1,
         deduplicateAppIcons = false,
         edgeReveal = true,
-        enabled = false,
+        enabled = true,
         excludedBundleIDs = {},
         fullWidth = false,
         fullWidthIgnoresDock = false,
@@ -1394,7 +1394,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "1",
-            displayName = "Code",
+            displayName = "Web",
         },
         {
             id = "454CECD4-5E9D-4ED1-95D7-979D48817F5F",
@@ -1403,7 +1403,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "2",
-            displayName = "Web",
+            displayName = "Terminal",
         },
         {
             id = "BEB842B5-E894-4791-9FD1-397C3CDD3538",
@@ -1412,7 +1412,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "3",
-            displayName = "Terminal",
+            displayName = "Notes",
         },
         {
             id = "248AA883-2261-4D45-943C-79C0E46A232B",
