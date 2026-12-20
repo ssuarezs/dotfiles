@@ -59,6 +59,7 @@ macos_apps=(
   ghostty
   docker-desktop
   karabiner-elements
+  omniwm
   raycast
 )
 
@@ -229,6 +230,7 @@ link_with_backup "$DOTFILES_DIR/agents/AGENTS.md" "$HOME/.config/opencode/AGENTS
 link_with_backup "$DOTFILES_DIR/opencode/opencode.json" "$HOME/.config/opencode/opencode.json"
 if is_macos; then
   link_with_backup "$DOTFILES_DIR/karabiner" "$HOME/.config/karabiner"
+  link_with_backup "$DOTFILES_DIR/omniwm/settings.luau" "$HOME/.config/omniwm/settings.luau"
 fi
 
 echo "==> tmux plugins"
