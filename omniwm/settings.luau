@@ -62,6 +62,11 @@ local settings: OmniWMSettings = {
             bundleId = "com.jetbrains.rider",
             id = "FE59C130-8F4F-4FC0-8353-AF3FF92416B6",
         },
+        {
+            assignToWorkspace = "5",
+            bundleId = "com.1password.1password",
+            id = "7FEA9559-6C8C-428F-A7C5-C22F9D26AB67",
+        },
     },
     appTheming = {
         custom = {},
